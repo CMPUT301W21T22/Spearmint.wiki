@@ -15,6 +15,8 @@ Team Members:
 
 
 * Sandy Yim - sowon
+<img src="https://cdn.discordapp.com/attachments/798264985192235042/813987924222804018/Itsasifthereeeehasbeendrawnawayand_babf93045933826edd3b1792793758a8.png" width="250" height="250">
+<img src="https://cdn.discordapp.com/attachments/798264985192235042/813988027369783316/images.png" width="250" height="250">
 
 
 * Jiho Park - jiho1 
