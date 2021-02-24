@@ -10,6 +10,8 @@ Team Members:
 * Daniel Jeon - djeon AKA Winter Soldier
 <img src="https://cdn.discordapp.com/attachments/798264985192235042/813695878224150538/image0.jpg" width="250" height="250">
 <img src="https://cdn.discordapp.com/attachments/798264985192235042/813696078813331476/image0.jpg" width="250" height="250">
+<img src="https://cdn.discordapp.com/attachments/798264985192235042/813986932350255104/Z.png" width="250" height="250">
+
 
 * Sandy Yim - sowon
 
