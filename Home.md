@@ -36,6 +36,23 @@
 * Object-Oriented Analysis
 * Glossary and Information Sources
 ***
+## Project Part 3 Deliverables
+* Sprint Planning and Reviews
+* Work Distribution
+* Storyboard Sequences
+* Object-Oriented Analysis
+* Java Docs
+* Choosing Emotions and Colors
+***
+## Project Part 4 Deliverables
+* Sprint Planning and Reviews
+* Work Distribution
+* User Interface Mockup
+* Storyboard Sequences
+* Object-Oriented Analysis
+* Java Docs
+* Credits
+***
 
 
 
