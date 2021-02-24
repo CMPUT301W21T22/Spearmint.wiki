@@ -11,7 +11,9 @@ Team Members:
 <img src="https://cdn.discordapp.com/attachments/798264985192235042/813695878224150538/image0.jpg" width="250" height="250">
 <img src="https://cdn.discordapp.com/attachments/798264985192235042/813696078813331476/image0.jpg" width="250" height="250">
 
-* Sandy Yim - sowon 
+* Sandy Yim - sowon
+<img src="https://cdn.discordapp.com/attachments/798264985192235042/801250981110874142/136973147_3515964231855555_7446167145593241595_n.png" width="250" height="250">
+
 * Jiho Park - jiho1 
 * Gavriel Lowie - gavriel 
 
