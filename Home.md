@@ -1,7 +1,17 @@
+***
 # Welcome to the ______ wiki!
-
-By: Andrew Tran
-
 ***
 
 Team Members:
+* Andrew Tran - hvtran
+* Michael Jiang - rjiang1 
+* Daniel Jeon - djeon
+![](https://cdn.discordapp.com/attachments/798264985192235042/813695878224150538/image0.jpg)
+* Sandy Yim - sowon 
+* Jiho Park - jiho1 
+* Gavriel Lowie - gavriel 
+
+***
+
+
+
