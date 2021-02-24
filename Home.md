@@ -21,7 +21,7 @@ Team Members:
 <img src="https://cdn.discordapp.com/attachments/771671417401770015/780463316459454504/b1d8464af4b55d146ccb799e49aa3c19.jpg" width="250" height="250">
 
 * Gavriel Lowie - gavriel
-<img src="https://cdn.discordapp.com/attachments/798264985192235042/809709609572892692/unknown.png" width="1000" height="250">
-<img src="https://cdn.discordapp.com/attachments/798264985192235042/811327623053574235/FB_IMG_1613505964841.jpg" width="1000" height="250">
+<img src="https://cdn.discordapp.com/attachments/798264985192235042/809709609572892692/unknown.png" width="1000" height="1000">
+<img src="https://cdn.discordapp.com/attachments/798264985192235042/811327623053574235/FB_IMG_1613505964841.jpg" width="1000" height="1000">
 
 ***
