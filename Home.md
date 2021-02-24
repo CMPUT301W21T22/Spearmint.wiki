@@ -3,8 +3,8 @@
 ***
 ## Team Members:
 * Andrew Tran - hvtran
-<img src="https://cdn.discordapp.com/attachments/798264985192235042/813700640151699496/image0.png" width="500" height="250">
-<img src="https://cdn.discordapp.com/attachments/798264985192235042/808930591423725618/dNxvyNwWTpCyB3MZNjIJOw.png" width="250" height="250">
+<img src="https://cdn.discordapp.com/attachments/798264985192235042/813700640151699496/image0.png" width="250" height="250">
+<img src="https://cdn.discordapp.com/attachments/798264985192235042/808930591423725618/dNxvyNwWTpCyB3MZNjIJOw.png" width="500" height="250">
 
 * Michael Jiang - rjiang1 
 * Daniel Jeon - djeon AKA Winter Soldier
