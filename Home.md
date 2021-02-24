@@ -16,7 +16,7 @@ Team Members:
 
 * Jiho Park - jiho1 
 * Gavriel Lowie - gavriel
-<img src="https://cdn.discordapp.com/attachments/798264985192235042/809709609572892692/unknown.png" width="250" height="250">
+<img src="https://cdn.discordapp.com/attachments/798264985192235042/809709609572892692/unknown.png" width="1000" height="250">
 
 ***
 
