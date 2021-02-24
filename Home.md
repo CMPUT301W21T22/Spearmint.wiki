@@ -22,8 +22,6 @@ Team Members:
 
 * Gavriel Lowie - gavriel
 <img src="https://cdn.discordapp.com/attachments/798264985192235042/809709609572892692/unknown.png" width="1000" height="250">
+<img src="https://cdn.discordapp.com/attachments/798264985192235042/811327623053574235/FB_IMG_1613505964841.jpg" width="1000" height="250">
 
 ***
-
-
-
