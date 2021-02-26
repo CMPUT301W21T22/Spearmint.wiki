@@ -1,7 +1,7 @@
 ***
 ## Project Part 2: Object-Oriented Analysis
 ***
-<img src="https://cdn.discordapp.com/attachments/807081209980518430/814791829106720788/unknown.png" width="1000" height="500" /> <br>
+![](https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox/KtbxLrjVklhnVHQbXnvvcVcxmnmSBCbtCg?projector=1) <br>
 **Open image in new tab** <br>
 ***
 <img src="https://ibb.co/TRgshNd" width="1000" height="500" />
