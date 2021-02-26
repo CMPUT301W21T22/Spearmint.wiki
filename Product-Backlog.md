@@ -111,3 +111,41 @@ Risk: Medium <br>
 ****Story Points:** 1 <br>**
 **Risk:** Low <br>
 ***
+## Searching
+**ID: 19 (US 05.01.01)** <br>
+**Requirement:** As an experimenter, I want to specify a keyword, and search for all experiments that are available. <br>
+**Rationale:** Experimenter are able to quickly search for specific experiment out of multiple experiments so that they can sort out unneeded experiments. <br>
+**Story Points:** 7 <br>
+**Risk:** High <br>
+
+**ID: 20 (US 05.02.01)** <br>
+**Requirement:** As an experimenter, I want search results to show each experiment with its description, owner username, and status. <br>
+**Rationale:** Allow search function for results to allow flexibility in searching for an experiment. <br>
+**Story Points:** 5 <br>
+**Risk**: Medium <br> <br>
+***
+## Location
+**ID: 21 (US 06.01.01)** <br>
+**Requirement**: As an owner, I want to specify if a Geo-location is required or not for trials. <br>
+**Rationale:** The experiment can have external factors such as temperature and atmospheric pressure of a location. Other experiments such as coin flip can be done inside where location does not matter because no external factors decide the experiment. <br>
+**Story Points:** 5 <br>
+**Risk:** High <br>
+
+**ID: 22 (US 06.02.01)** <br>
+**Requirement:** As an experimenter, I want to add Geo-location to experimental trials that need it. <br>
+**Rationale:** There may certain experimental trials that require or would benefit the experiment by adding geo-location. <br>
+**Story Points:** 1 <br>
+**Risk:** Low <br>
+
+**ID: 23 (US 06.03.01)** <br>
+**Requirement:** As an experimenter, I want to be warned about geo-location trials. <br>
+**Rationale:** There should be a warning just in case the experimenter may not want to disclose their location . <br>
+**Story Points:** 3 <br>
+**Risk:** Medium <br>
+
+**ID: 24 (US 06.04.01)** <br>
+**Requirement:** As an experimenter, I want to see a map of geo-locations of a geo-location enabled experiment. <br>
+**Rationale:** If an experiment is location-specific, this allows the experimenter to see where the experiment took place in a location-specific environment. <br>
+**Story Points:** 3 <br>
+**Risk:** Medium <br> <br>
+***
