@@ -1,1 +1,1 @@
-https://drive.google.com/drive/folders/1vzuf-jziJPXJCsj3L_jqFGbOsW_tQO6F
+https://cdn.discordapp.com/attachments/807081209980518430/814812914111479848/unknown.png
