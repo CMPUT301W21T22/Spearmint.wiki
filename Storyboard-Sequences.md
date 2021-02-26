@@ -1,1 +1,1 @@
-Input storyboard sequences
+![](https://cdn.discordapp.com/attachments/798265672869871647/814822852301553694/storyboardsequence.PNG)
