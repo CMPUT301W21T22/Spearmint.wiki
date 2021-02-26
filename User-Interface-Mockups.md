@@ -53,6 +53,7 @@ This screen shows the incrementing count-based trial. There are several buttons 
 ***
 **User Profile** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814819431175421992/unknown.png" width="250" height="500" /> <br>
+This screen shows the user's profile, and displays the username and their email.
 ***
 **Histogram + Plot** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814821291407966258/unknown.png" width="250" height="500" /> <br>
