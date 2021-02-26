@@ -9,8 +9,11 @@
 * Jiho Park - jiho1 
 * Gavriel Lowie - gavriel
 ***
-***
 ## Project Part 2 Deliverables
+* Product Backlog
+* User Interface Mockups and Storyboard Sequences
+* Object-Oriented Analysis
+* Tool use
 ***
 ## Project Part 3 Deliverables
 ***
