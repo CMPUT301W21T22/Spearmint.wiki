@@ -1,3 +1,3 @@
 https://docs.google.com/document/d/1E3D1aJ0J4i1I9tlzC6Vib4LYFGQynULWGpPY-ydEGEk/edit?usp=sharing
 
-https://cdn.discordapp.com/attachments/807081209980518430/814664624062332948/unknown.png
+<img src="https://cdn.discordapp.com/attachments/807081209980518430/814664624062332948/unknown.png" width="250" height="250">
