@@ -1,5 +1,5 @@
 ***
-## Project Part 2 Deliverables Work Distribution
+## Project Part 2 Deliverables
 ***
 Product Backlog:
 * Jiho
