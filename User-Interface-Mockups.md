@@ -41,7 +41,9 @@
 **Publish Experiment** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814817932273254400/unknown.png" width="250" height="500" /> <br>
 ***
-
+**Incrementing Count-based Trial** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814818140538142750/unknown.png" width="250" height="500" /> <br>
+***
 
 
 
