@@ -2,7 +2,7 @@
 # Welcome to the Experiment Tracker
 ***
 ## Team Members:
-* Andrew Tran - hvtran
+* [Andrew Tran](https://github.com/hvtraan) - hvtran
 * Michael Jiang - rjiang1
 * Daniel Jeon - djeon
 * Sandy Yim - sowon
