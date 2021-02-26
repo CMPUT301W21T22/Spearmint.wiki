@@ -1,1 +1,0 @@
-Input glossary and information sources here
