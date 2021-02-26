@@ -73,3 +73,22 @@ Risk: Medium <br>
 **Story Points:** 3 <br>
 **Risk:** Medium <br>
 ***
+## QR Codes
+**ID: 13 (US 03.01.01)** <br>
+**Requirement:** As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to). <br>
+**Rationale:** This allows quick access for the public to view the experiment and its trial result. <br>
+**Story Points:** 10 <br>
+**Risk: ** High <br>
+
+**ID: 14 (US 03.02.01)** <br>
+**Requirement:** As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to. <br>
+**Rationale:** Using QR codes will be able to let the experimenter to efficiently record their result of their trial. <br>
+**Story Points:** 3 <br>
+**Risk:** Medium <br>
+
+**ID: 15 (US 03.03.01)** <br>
+**Requirement:** As an experimenter, I want to be able to register an arbitrary bar code (such as one off of your favourite book) to act a specific experiment result for a trial. <br>
+**Rationale:** Register a barcode for quick access for the public to view the result of a specific trial. <br>
+**Story Points:** 3 <br>
+**Risk:** Medium <br>
+***
