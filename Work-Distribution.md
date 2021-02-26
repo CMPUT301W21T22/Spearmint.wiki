@@ -4,7 +4,8 @@
 Product Backlog:
 * Jiho
 * Sandy
-* User Interface Mockups and Storyboard Sequences:
+***
+User Interface Mockups and Storyboard Sequences:
 * Michael
 * Gave
 ***
