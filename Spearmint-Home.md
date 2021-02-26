@@ -1,5 +1,5 @@
 ***
-# Welcome to the Experiment Tracker
+# Welcome to the Spearmint
 ***
 ## Team Members:
 * [Andrew Tran](https://github.com/hvtraan) - hvtran
