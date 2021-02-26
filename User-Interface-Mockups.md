@@ -54,8 +54,17 @@
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814821291407966258/unknown.png" width="250" height="500" /> <br>
 ***
 **Statistics** <br>
-<img https://cdn.discordapp.com/attachments/798265672869871647/814821610292117555/unknown.png" width="250" height="500" /> <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814821610292117555/unknown.png" width="250" height="500" /> <br>
 ***
 **Experiment List Results** <br>
-<img https://cdn.discordapp.com/attachments/798265672869871647/814821704513224724/unknown.png" width="250" height="500" /> <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814821704513224724/unknown.png" width="250" height="500" /> <br>
+***
+**Congratulation Screen** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814822269871980554/unknown.png" width="250" height="500" /> <br>
+***
+**Share Location** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814822445466779678/unknown.png" width="250" height="500" /> <br>
+***
+**Map** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814822555243642920/unknown.png" width="250" height="500" /> <br>
 ***
