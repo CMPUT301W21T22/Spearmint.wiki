@@ -1,6 +1,4 @@
 ***
-# Roles
-***
 ## Project Part 2 Deliverables Work Distribution
 ***
 Product Backlog:
