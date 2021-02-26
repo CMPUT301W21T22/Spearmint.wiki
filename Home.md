@@ -1,5 +1,5 @@
 ***
-# Welcome to the Spearmint
+# Welcome to Spearmint
 ***
 ## Team Members:
 * [Andrew Tran](https://github.com/hvtraan) - hvtran
