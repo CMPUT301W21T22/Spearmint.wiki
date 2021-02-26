@@ -57,20 +57,26 @@ This screen shows the user's profile, and displays the username and their email.
 ***
 **Histogram + Plot** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814821291407966258/unknown.png" width="250" height="500" /> <br>
+Experimenter can view a histogram and plot diagram of the experiment
 ***
 **Statistics** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814821610292117555/unknown.png" width="250" height="500" /> <br>
+Experimenter can view the quartiles, median, mean, and stdev of the current trial
 ***
 **Experiment List Results** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814821704513224724/unknown.png" width="250" height="500" /> <br>
+The owner can view the results of their experiment and have the option to delete certain results
 ***
 **Congratulation Screen** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814822269871980554/unknown.png" width="250" height="500" /> <br>
+The experimenter gets a new view when they scan a code for an experiment that can update certain trials (e.g. scan QR code to increment by one)
 ***
 **Share Location** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814822445466779678/unknown.png" width="250" height="500" /> <br>
+Experimenter gets a warning that their location will be shared if they subscribe to this experiment
 ***
 **Map** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814822555243642920/unknown.png" width="250" height="500" /> <br>
+Experimenter gets access to the geo-location of a geo-location experiment
 ***
 
