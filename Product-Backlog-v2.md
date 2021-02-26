@@ -54,3 +54,22 @@ Risk: Medium <br>
 **Story Points:** 4 <br>
 **Risk:** Medium <br> 
 ***
+## Questions
+**ID: 10 (US 02.01.01)** <br>
+**Requirement:** As an experimenter, I want to ask a question about an experiment. <br>
+**Rationale:** This is so that an experimenter can ask for clarification to try to understand an experiment further. <br>
+**Story Points:** 7 <br>
+**Risk:** High <br> 
+
+**ID: 11 (US 02.02.01)** <br>
+**Requirement:** As an experimenter or owner, I want to ask to reply to questions about an experiment. <br>
+**Rationale:** This is so that the experimenter/owner can provide more information or clarification to the questio. <br>
+**Story Points:** 3 <br>
+**Risk:** Medium <br>
+
+**ID: 12 (US 02.03.01)** <br>
+**Requirement:** As an experimenter or owner, I want to browse questions and replies about an experiment. <br>
+**Rationale:** Certain experimenters/owners may have similar questions to other experimenters’ questions. <br>
+**Story Points:** 3 <br>
+**Risk:** Medium <br>
+***
