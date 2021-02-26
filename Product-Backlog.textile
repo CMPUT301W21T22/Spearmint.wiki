@@ -57,7 +57,7 @@ Risk: low <br> <br>
 Requirement: As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about current trials. <br>
 Rationale: Experimenters have the option to view their own findings to publish clear and accurate results of the experiment <br>
 Story Points: 4 <br>
-Risk: medium <br> <br> <br>
+Risk: medium <br> 
 
 ***
 
