@@ -59,38 +59,47 @@ Rationale: Experimenters have the option to view their own findings to publish c
 Story Points: 4 <br>
 Risk: medium <br> <br> <br>
 
-_**Questions**_ <br>
 ***
 
-**ID: ** <br>
-Requirement: <br>
-Rationale: <br>
-Story Points: <br>
-Risk: <br> <br>
+_**Questions**_ <br>
 
-**ID: ** <br>
-Requirement: <br>
-Rationale: <br>
-Story Points: <br>
-Risk: <br> <br>
+***
 
-**ID: ** <br>
-Requirement: <br>
-Rationale: <br>
-Story Points: <br>
-Risk: <br> <br>
+**ID: 10 (US 02.01.01) ** <br>
+Requirement: As an experimenter, I want to ask a question about an experiment. <br>
+Rationale: This is so that an experimenter can ask for clarification to try to understand an experiment further. <br>
+Story Points: 7 <br>
+Risk: high <br> <br>
 
-**ID: ** <br>
-Requirement: <br>
-Rationale: <br>
-Story Points: <br>
-Risk: <br> <br>
+**ID: 11 (US 02.02.01) ** <br>
+Requirement: As an experimenter or owner, I want to ask to reply to questions about an experiment. <br>
+Rationale: This is so that the experimenter/owner can provide more information or clarification to the questio. <br>
+Story Points: 3 <br>
+Risk: medium <br> <br>
 
-**ID: ** <br>
-Requirement: <br>
-Rationale: <br>
-Story Points: <br>
-Risk: <br> <br>
+**ID: 12 (US 02.03.01) ** <br>
+Requirement: As an experimenter or owner, I want to browse questions and replies about an experiment. <br>
+Rationale: Certain experimenters/owners may have similar questions to other experimenters’ questions. <br>
+Story Points: 3 <br>
+Risk: medium <br> <br>
+
+***
+
+_**QR Codes**_
+
+***
+
+**ID: 13 (US 03.01.01) ** <br>
+Requirement: As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and trial result (for instance PASS for a binomial trial I subscribed to). <br>
+Rationale: This allows quick access for the public to view the experiment and its trial result. <br>
+Story Points: 10 <br>
+Risk: high <br> <br>
+
+**ID: 14 (US 03.02.01) ** <br>
+Requirement: As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to. <br>
+Rationale: Using QR codes will be able to let the experimenter to efficiently record their result of their trial. <br>
+Story Points: 3 <br>
+Risk: medium <br> <br>
 
 **ID: ** <br>
 Requirement: <br>
