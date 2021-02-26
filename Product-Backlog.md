@@ -1,13 +1,34 @@
-**Experiments:** <br>
+_**Experiments:**_ <br>
 
-ID: 1 (US 01.01.01) <br>
-As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials. <br>
+**ID: 1 (US 01.01.01)** <br>
+Requirement: As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials. <br>
 Rationale: This is so that the owner can share their findings publicly. <br>
 Story Points: 10 <br>
 Risk: high <br>
 
-ID: 2 (US 01.02.01) <br>
-As an owner, I want to unpublish an experiment. <br>
+**ID: 2 (US 01.02.01)** <br>
+Requirement: As an owner, I want to unpublish an experiment. <br>
 Rationale: The owner has the freedom of choice to remove their own study, or there was misconduct in the experiment. <br>
 Story Points: 1 <br>
 Risk: low <br>
+
+**ID: 3 (US 01.03.01)** <br>
+Requirement: As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added. <br>
+Rationale: 
+The experiment either has no need to continue or the owner is satisfied with the end result. Public has no permission to edit other people’s experiment <br>
+Story Points: 1 <br>
+Risk: low <br>
+
+**ID: 4 (US 01.04.01)** <br>
+Requirement: 
+As an owner or experimenter, I want to subscribe to an experiment to participate in it. <br>
+Rationale: When subscribing to an experiment, users can find an experiment easily without having to go through the list of experiments all over again. The subscribed experiment can be added to the user's data. <br>
+Story Points: 2 <br>
+Risk: medium <br>
+
+**ID: 5 (US 01.05.01)** <br>
+Requirement: As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment. <br>
+Rationale: Experimenters have the option to have multiple trials if needed. <br>
+Story Points: 3 <br>
+Risk: medium <br>
+
