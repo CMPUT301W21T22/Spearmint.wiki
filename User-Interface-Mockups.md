@@ -23,5 +23,16 @@
 **Viewing Experiment** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814816780102271006/unknown.png" width="250" height="500" /> <br>
 ***
+**Viewing Notifications** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814817069635076117/unknown.png" width="250" height="500" /> <br>
+***
+**Asking question + subscribe** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814817173339635722/unknown.png" width="250" height="500" /> <br>
+***
+
+
+
+
+
 
 
