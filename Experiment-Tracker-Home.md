@@ -10,7 +10,7 @@
 * Gavriel Lowie - gavriel
 ***
 ## Project Part 2 Deliverables
-* Product Backlog
+* [Product Backlog](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/Product-Backlog)
 * User Interface Mockups and Storyboard Sequences
 * [Object-Oriented Analysis](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/UML-Class-Diagram)
 * Tool use
