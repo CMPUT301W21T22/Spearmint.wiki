@@ -19,35 +19,37 @@ This screen shows the user's published experiments.
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814816440958844928/unknown.png" width="250" height="500" /> <br>
 The user is able to edit the details of the experiment they wish to publish. This includes information such as description, experiment type, location, and the minimum amount of trials.
 ***
-**Trial Search** <br>
+**Experiment Search** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814816728574853130/unknown.png" width="250" height="500" /> <br>
+This allows the user to search up a specific experiment they may be interested in. The trial that is listed also shows the username and status the experiment's owner.
 ***
 **Viewing Experiment** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814816780102271006/unknown.png" width="250" height="500" /> <br>
+This screen is shown after the user clicks on the experiment. This shows the description of the experiment and allows the user to subscribe or ask a question with the add button below.
 ***
 **Viewing Notifications** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814817069635076117/unknown.png" width="250" height="500" /> <br>
+This screen shows the user's own notifications. 
 ***
 **Asking question + subscribe** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814817173339635722/unknown.png" width="250" height="500" /> <br>
+This screen is shown after pressing the add button at the bottom of "Viewing Experiment". There is an option to subscribe to the experiment or to submit a question/comment. 
 ***
 **Viewing questions + replies** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814817312149733436/unknown.png" width="250" height="500" /> <br>
+The user can look at the specific questions, comments, and replies of other users on a specific experiment.
 ***
 **Replying to question** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814817643894669313/unknown.png" width="250" height="500" /> <br>
+This allows the owner of an experiment to reply to a certain question or comment. 
 ***
 **QR Code** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814817792133038080/unknown.png" width="250" height="500" /> <br>
-***
-**Publish Experiment** <br>
-<img src="https://cdn.discordapp.com/attachments/798265672869871647/814817932273254400/unknown.png" width="250" height="500" /> <br>
+This screen shows up after generating a QR Code for the user's experiment.
 ***
 **Incrementing Count-based Trial** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814818140538142750/unknown.png" width="250" height="500" /> <br>
-***
-**Searches Trial** <br>
-<img src="https://cdn.discordapp.com/attachments/798265672869871647/814818405961564201/unknown.png" width="250" height="500" /> <br>
+This screen shows the incrementing count-based trial. There are several buttons on this page, and the user has the ability to generate the QR Code, Save the progress of the trial, or to access geo-location and view map. 
 ***
 **User Profile** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814819431175421992/unknown.png" width="250" height="500" /> <br>
