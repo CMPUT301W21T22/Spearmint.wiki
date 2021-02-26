@@ -44,6 +44,8 @@
 **Incrementing Count-based Trial** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814818140538142750/unknown.png" width="250" height="500" /> <br>
 ***
-
+**Searching ** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814818405961564201/unknown.png" width="250" height="500" /> <br>
+***
 
 
