@@ -12,7 +12,7 @@
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/Product-Backlog)
 * User Interface Mockups
-* [Storyboard Sequences] (https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/Storyboard-Sequences)
+* [Storyboard Sequences](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/UML-Class-Diagram)
 ***
 ## Project Part 3 Deliverables
