@@ -50,3 +50,12 @@
 **User Profile** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814819431175421992/unknown.png" width="250" height="500" /> <br>
 ***
+**Histogram + Plot** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814821291407966258/unknown.png" width="250" height="500" /> <br>
+***
+**Statistics** <br>
+<https://cdn.discordapp.com/attachments/798265672869871647/814821610292117555/unknown.png" width="250" height="500" /> <br>
+***
+**Experiment List Results** <br>
+<https://cdn.discordapp.com/attachments/798265672869871647/814821704513224724/unknown.png" width="250" height="500" /> <br>
+***
