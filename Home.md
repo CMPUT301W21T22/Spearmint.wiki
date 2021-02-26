@@ -6,7 +6,9 @@
 <img src="https://cdn.discordapp.com/attachments/798264985192235042/813700640151699496/image0.png" width="250" height="250">
 <img src="https://cdn.discordapp.com/attachments/798264985192235042/808930591423725618/dNxvyNwWTpCyB3MZNjIJOw.png" width="500" height="250">
 
-* Michael Jiang - rjiang1 
+* Michael Jiang - rjiang1
+<img src="https://cdn.discordapp.com/attachments/798264985192235042/814649995654987858/download_2.jpg" width="250" height="250">
+
 * Daniel Jeon - djeon AKA Winter Soldier
 <img src="https://cdn.discordapp.com/attachments/798264985192235042/813695878224150538/image0.jpg" width="250" height="250">
 <img src="https://cdn.discordapp.com/attachments/798264985192235042/813696078813331476/image0.jpg" width="250" height="250">
