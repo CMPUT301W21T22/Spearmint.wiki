@@ -1,5 +1,5 @@
 ***
-# Welcome to the ______ wiki!
+# Welcome to the Busy Bee wiki!
 ***
 ## Team Members:
 * Andrew Tran - hvtran
