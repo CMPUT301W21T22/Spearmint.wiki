@@ -1,6 +1,22 @@
 ***
 **User Welcome Screen** <br>
-<img src="https://cdn.discordapp.com/attachments/798265672869871647/814814833936433172/unknown.png" width="250" height="500" />
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814814833936433172/unknown.png" width="250" height="500" /> <br>
+***
 **User Login** <br>
-<img src="https://cdn.discordapp.com/attachments/798265672869871647/814815365909053451/unknown.png" width="250" height="500" />
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814815365909053451/unknown.png" width="250" height="500" /> <br>
+***
+**Empty Experiment List** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814815453318348800/unknown.png" width="250" height="500" /> <br>
+***
+**Filled Experiment List** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814815807333859348/unknown.png" width="250" height="500" /> <br>
+***
+**Adding Experiment Result** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814815365909053451/unknown.png" width="250" height="500" /> <br>
+***
+**Creating Experiment** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814816440958844928/unknown.png" width="250" height="500" /> <br>
+***
+**Trial Search** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814816728574853130/unknown.png" width="250" height="500" /> <br>
 ***
