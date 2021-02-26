@@ -10,5 +10,5 @@
 * Group worked on project backlog together
 * Changed the project due project not fitting program description
 * Group will split to assigned work distribution after discussing project
-
+* got roasted
 ***
