@@ -83,7 +83,7 @@ Risk: medium <br> <br>
 
 ***
 
-_**QR Codes:**_
+_**QR Codes:**_ <br>
 ***
 
 **ID: 13 (US 03.01.01)** <br>
@@ -98,13 +98,17 @@ Rationale: Using QR codes will be able to let the experimenter to efficiently re
 Story Points: 3 <br>
 Risk: medium <br> <br>
 
-**ID: ** <br>
-Requirement: <br>
-Rationale: <br>
-Story Points: <br>
-Risk: <br> <br>
+**ID: 15 (US 03.03.01)** <br>
+Requirement: As an experimenter, I want to be able to register an arbitrary bar code (such as one off of your favourite book) to act a specific experiment result for a trial. <br>
+Rationale: Register a barcode for quick access for the public to view the result of a specific trial. <br>
+Story Points: 3 <br>
+Risk: medium <br> <br>
 
-**ID: ** <br>
+***
+_**User Profile:**_ <br>
+***
+
+**ID: 16 (US 04.01.01)** <br>
 Requirement: <br>
 Rationale: <br>
 Story Points: <br>
