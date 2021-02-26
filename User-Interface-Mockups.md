@@ -36,9 +36,11 @@
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814817643894669313/unknown.png" width="250" height="500" /> <br>
 ***
 **QR Code** <br>
-<img src="https://cdn.discordapp.com/attachments/798265672869871647/814817792133038080/unknown.pngg" width="250" height="500" /> <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814817792133038080/unknown.png" width="250" height="500" /> <br>
 ***
-
+**Publish Experiment** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814817932273254400/unknown.png" width="250" height="500" /> <br>
+***
 
 
 
