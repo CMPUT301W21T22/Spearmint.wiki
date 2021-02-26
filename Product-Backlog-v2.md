@@ -92,3 +92,22 @@ Risk: Medium <br>
 **Story Points:** 3 <br>
 **Risk:** Medium <br>
 ***
+## User Profile
+**ID: 16 (US 04.01.01)** <br>
+**Requirement:** As an owner or experimenter, I want a profile with a unique username and my contact information. <br>
+**Rationale:** This is so that if someone wants to contact or interact with the owner/experimenter, they are able to locate the owner/experimenter’s contact information. <br>
+**Story Points:** 7 <br>
+**Risk:** High <br>
+
+**ID: 17 (US 04.02.01)** <br>
+**Requirement:** As an owner or experimenter, I want to edit the contact information in my profile. <br>
+**Rationale:** The owner/experimenter should be able to edit because they may have outdated or incorrect information. <br>
+**Story Points:** 1 <br>
+**Risk:** Low <br>
+
+**ID: 18 (US 04.03.01)** <br>
+**Requirement:** As an owner or experimenter, I want to retrieve and show the profile of a presented username. <br>
+**Rationale:** The owner/experimenter may be interested in contacting or interacting with that certain individual, and finding their profile would show their contact information. <br>
+****Story Points:** 1 <br>**
+**Risk:** Low <br>
+***
