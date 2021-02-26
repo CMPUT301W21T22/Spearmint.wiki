@@ -68,3 +68,8 @@
 **Map** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814822555243642920/unknown.png" width="250" height="500" /> <br>
 ***
+
+***
+**Map** <br>
+<img src="https://cdn.discordapp.com/attachments/814825254056493097/814825382079102986/unknown.png" width="250" height="500" /> <br>
+***
