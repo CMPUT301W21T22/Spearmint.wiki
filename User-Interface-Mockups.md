@@ -32,7 +32,12 @@
 **Viewing questions + replies** <br>
 <img src="https://cdn.discordapp.com/attachments/798265672869871647/814817312149733436/unknown.png" width="250" height="500" /> <br>
 ***
-
+**Replying to question** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814817643894669313/unknown.png" width="250" height="500" /> <br>
+***
+**QR Code** <br>
+<img src="https://cdn.discordapp.com/attachments/798265672869871647/814817792133038080/unknown.pngg" width="250" height="500" /> <br>
+***
 
 
 
