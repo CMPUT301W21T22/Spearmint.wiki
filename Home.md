@@ -20,11 +20,10 @@
 * Code Base of Prototype
 * Code Documentation
 * Test Cases
-* Object-Oriented Design
-* Product Backlog
-* User Interface Mockups and Storyboard Sequences
+* [Object-Oriented Analysis](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/UML-Class-Diagram)
+* [Product Backlog](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/Product-Backlog)
+* [User Interface Mockups](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/User-Interface-Mockups)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W21T22/Spearmint/wiki/Sprint-Planning-and-Reviews)
-* Demonstration
 ***
 ## Project Part 4 Deliverables
 ***
