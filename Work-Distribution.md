@@ -6,7 +6,7 @@
 **Tool use:** (T22 Ongoing) <br>
 ***
 ## Project Part 3 Deliverables
-**Addressing Feedback:** (Gave) <br>
+**Addressing Feedback:** (Gave and Andrew) <br>
 **Code Base of Prototype:** (T22 Ongoing) <br>
 **Code Documentation:** (T22 Ongoing) <br>
 **Test Cases:** (Sandy, Michael and JiHo)
