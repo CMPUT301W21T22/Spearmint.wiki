@@ -3,11 +3,11 @@
 ***
 ## Team Members:
 * [Andrew Tran](https://github.com/hvtraan) - hvtran
-* Michael Jiang - rjiang1
-* Daniel Jeon - djeon
-* Sandy Yim - sowon
-* Jiho Park - jiho1 
-* Gavriel Lowie - gavriel
+* [Michael Jiang](https://github.com/michaeljiang525) - rjiang1
+* [Daniel Jeon](https://github.com/DoJeon1) - djeon
+* [Sandy Yim](https://github.com/sandysowon) - sowon
+* [Jiho Park](https://github.com/ljpark0153) - jiho1 
+* [Gavriel Lowie](https://github.com/gavriellowie) - gavriel
 ***
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/Product-Backlog)
