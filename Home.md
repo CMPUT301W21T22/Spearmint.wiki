@@ -16,7 +16,7 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/UML-Class-Diagram)
 ***
 ## Project Part 3 Deliverables
-* Addressing Feedback
+* [Addressing Feedback](https://github.com/CMPUT301W21T22/Spearmint/wiki/Addressing-Feedback)
 * Code Base of Prototype
 * Code Documentation
 * Test Cases
