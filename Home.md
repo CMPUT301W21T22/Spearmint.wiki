@@ -16,6 +16,15 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/UML-Class-Diagram)
 ***
 ## Project Part 3 Deliverables
+* Addressing Feedback
+* Code Base of Prototype
+* Code Documentation
+* Test Cases
+* Object-Oriented Design
+* Product Backlog
+* User Interface Mockups and Storyboard Sequences
+* Sprint Planning and Reviews
+* Demonstration
 ***
 ## Project Part 4 Deliverables
 ***
