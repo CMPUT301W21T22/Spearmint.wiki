@@ -1,23 +1,19 @@
 ***
 ## Project Part 2 Deliverables
+**Product Backlog:** (JiHo and Sandy) <br>
+**User Interface Mockups and Storyboard Sequences:** (Michael and Gave) <br>
+**Object-Oriented Analysis:** (Andrew and Daniel) <br>
+**Tool use:** (T22 Ongoing) <br>
 ***
-Product Backlog:
-* Jiho
-* Sandy
-***
-User Interface Mockups and Storyboard Sequences:
-* Michael
-* Gave
-***
-Object-Oriented Analysis:
-* Andrew
-* Daniel
-***
-Tool use:
-* Jiho
-* Sandy
-* Michael
-* Gave
-* Andrew
-* Daniel
+## Project Part 3 Deliverables
+**Addressing Feedback:** (Gave) <br>
+**Code Base of Prototype:** (T22 Ongoing) <br>
+**Code Documentation:** (T22 Ongoing) <br>
+**Test Cases:** (Sandy, Michael and JiHo)
+**Object-Oriented Design:** (Andrew and Daniel) <br>
+**Product Backlog:** (Sandy and JiHo) <br>
+**User Interface Mockups and Storyboard Sequences:** (Michael and Gave) <br>
+**Sprint Planning and Reviews:** (Daniel and Gave) <br>
+**Demonstration:** (Andrew) <br>
+**Tool use:** (T22 Ongoing) <br>
 ***
