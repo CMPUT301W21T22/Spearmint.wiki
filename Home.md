@@ -23,7 +23,7 @@
 * Object-Oriented Design
 * Product Backlog
 * User Interface Mockups and Storyboard Sequences
-* Sprint Planning and Reviews
+* [Sprint Planning and Reviews](https://github.com/CMPUT301W21T22/Spearmint/wiki/Sprint-Planning-and-Reviews)
 * Demonstration
 ***
 ## Project Part 4 Deliverables
