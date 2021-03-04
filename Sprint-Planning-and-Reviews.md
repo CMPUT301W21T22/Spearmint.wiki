@@ -7,11 +7,6 @@ Gavriel and Michael:
 Jiho and Sandy:
 - US 05.01.01 (search experiment with keyword)
 
-Whoever finishes first:
-- empty experiment page
-- add an experiment
-- create multiple experiments
-
 whoever finishes first (pls try to go in order)
 (also pls look at product backlog for more specificity!!)
 
