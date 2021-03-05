@@ -1,3 +1,8 @@
+# [Thursday, February 25th, 2021](https://github.com/CMPUT301W21T22/Spearmint/wiki/Thursday,-February-25th,-2021)
+
+***
+Project part 2 planning
+
 # [Wednesday, March 3rd, 2021](https://github.com/CMPUT301W21T22/Spearmint/wiki/Wednesday,-March-3rd,-2021)
 
 ***
