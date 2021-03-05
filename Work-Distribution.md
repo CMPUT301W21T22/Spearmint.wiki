@@ -29,6 +29,7 @@ Sandy Yim: <br>
 * Contributed to UML diagram
 * Contributed to storyboard sequence
 * Contributed to project wiki descriptions
+* Created project to-do list
 
 ***
 ## Project Part 3 Deliverables
