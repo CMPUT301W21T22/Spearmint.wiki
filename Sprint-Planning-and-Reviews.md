@@ -19,3 +19,5 @@ whoever finishes first (pls try to go in order)
 - US 01.04.01 (subscribe to experiment)
 - US 02.03.01 (show q&a's about experiment)
 - US 01.08.01 (ignore certain experimenter's results)
+
+(Wednesday, March 3rd, 2021)[https://github.com/CMPUT301W21T22/Spearmint/wiki/Wednesday,-March-3rd,-2021]
