@@ -9,7 +9,7 @@
 **Addressing Feedback:** (Gave and Andrew) <br>
 **Code Base of Prototype:** (T22 Ongoing) <br>
 **Code Documentation:** (T22 Ongoing) <br>
-**Test Cases:** (Sandy, Michael and JiHo)
+**Test Cases:** (Sandy, Michael and JiHo) <br>
 **Object-Oriented Design:** (Andrew and Daniel) <br>
 **Product Backlog:** (Sandy and JiHo) <br>
 **User Interface Mockups and Storyboard Sequences:** (Michael and Gave) <br>
