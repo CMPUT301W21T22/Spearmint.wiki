@@ -1,19 +1,58 @@
 ***
-## Project Part 2 Deliverables
-**Product Backlog:** (JiHo and Sandy) <br>
-**User Interface Mockups and Storyboard Sequences:** (Michael and Gave) <br>
-**Object-Oriented Analysis:** (Andrew and Daniel) <br>
-**Tool use:** (T22 Ongoing) <br>
+## Project Part 2
+Andrew Tran: <br>
+* Contributed to product backlog
+* Created and contributed to UML diagram
+* Fixed product backlog issue
+* Created wiki with links and description
+
+Daniel Jeon: <br>
+* Absent due to medical reasons
+
+Gavriel Lowie: <br>
+* Contributed to product backlog
+* Contributed to design UI mockups
+* Contributed to storyboard sequence
+* Contributed to UML diagram
+
+Jiho Park: <br>
+* Contributed to product backlog
+* Contributed to UML diagram
+
+Michael Jiang: <br>
+* Contributed to product backlog
+* Designed UI mockups
+* Contributed to storyboard sequence
+
+Sandy Yim: <br>
+* Contributed to product backlog
+* Contributed to UML diagram
+* Contributed to storyboard sequence
+* Contributed to project wiki descriptions
+
 ***
 ## Project Part 3 Deliverables
-**Addressing Feedback:** (Gave and Andrew) <br>
-**Code Base of Prototype:** (T22 Ongoing) <br>
-**Code Documentation:** (T22 Ongoing) <br>
-**Test Cases:** (Sandy, Michael and JiHo) <br>
-**Object-Oriented Design:** (Andrew and Daniel) <br>
-**Product Backlog:** (Sandy and JiHo) <br>
-**User Interface Mockups and Storyboard Sequences:** (Michael and Gave) <br>
-**Sprint Planning and Reviews:** (Daniel and Gave) <br>
-**Demonstration:** (Andrew) <br>
-**Tool use:** (T22 Ongoing) <br>
+Andrew Tran: <br>
+* US 01.01.01 (publish experiment)
+
+Daniel Jeon: <br>
+* US 01.01.01 (publish experiment)
+
+Gavriel Lowie: <br>
+* US 04.01.01 (make profile)
+* Committed project onto GitHub
+* Created Firebase for data storage
+* Created README
+
+Jiho Park: <br>
+* US 05.01.01 (search experiment with keyword)
+
+Michael Jiang: <br>
+* US 04.01.01 (make profile)
+* Added UI mockups in README
+
+Sandy Yim: <br>
+* US 05.01.01 (search experiment with keyword)
+
+*updated as of March 4th, 2021, not complete
 ***
