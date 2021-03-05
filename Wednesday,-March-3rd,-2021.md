@@ -1,4 +1,4 @@
-# General meeting comments:
+# General meeting comments
 - received suggestions from TA about how to split the work and plan the rest of the project
 - decided to pair partners up and partners work together for each user story
 - plan to complete 12 user stories before part 3 is due on March 19th, 6 stories a week for the next two weeks, 2 user stories a week per pair ideally
@@ -25,6 +25,6 @@ Whichever pair finishes first will continue to take on these user stories next:
 - US 02.03.01 (show Q&A's about experiment)
 - US 01.08.01 (ignore certain experimenter's results)
 
-# Questions:
+# Questions
 
 - forgot to create a local repo, restart from scratch? (not a lot of work was done though)
