@@ -43,6 +43,7 @@ Gavriel Lowie: <br>
 * Committed project onto GitHub
 * Created Firebase for data storage
 * Created README
+* Edited Work Distribution 
 
 Jiho Park: <br>
 * US 05.01.01 (search experiment with keyword)
