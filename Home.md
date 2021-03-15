@@ -18,9 +18,6 @@
 ***
 ## Project Part 3 Deliverables
 * [Addressing Feedback](https://github.com/CMPUT301W21T22/Spearmint/wiki/Addressing-Feedback)
-* Code Base of Prototype
-* Code Documentation
-* Test Cases
 * [User Interface Mockups](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/User-Interface-Mockups)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/UML-Class-Diagram)
 * [Product Backlog](https://github.com/CMPUT301W21T22/Experiment-Tracker/wiki/Product-Backlog)
