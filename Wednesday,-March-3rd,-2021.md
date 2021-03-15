@@ -1,4 +1,6 @@
 # General meeting comments
+- Type of Meeting: Biweekly Scrum
+- Attendees: Andrew, Jiho, Michael, Sandy, Gavriel, Daniel
 - received suggestions from TA about how to split the work and plan the rest of the project
 - decided to pair partners up and partners work together for each user story
 - plan to complete 12 user stories before part 3 is due on March 19th, 6 stories a week for the next two weeks, 2 user stories a week per pair ideally
