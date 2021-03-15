@@ -22,3 +22,8 @@ Project part 3 planning
 
 ***
 
+# [Sunday, March 14th, 2021](https://github.com/CMPUT301W21T22/Spearmint/wiki/Sunday,-March-14th,-2021)
+
+Project part 3 planning
+
+***
