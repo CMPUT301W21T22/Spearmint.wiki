@@ -52,6 +52,7 @@ Jiho Park: <br>
 Michael Jiang: <br>
 * US 04.01.01 (make profile)
 * Added UI mockups in README
+* Added references page
 
 Sandy Yim: <br>
 * US 05.01.01 (search experiment with keyword)
