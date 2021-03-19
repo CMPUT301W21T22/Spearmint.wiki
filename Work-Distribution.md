@@ -38,6 +38,7 @@ Andrew Tran: <br>
 * Completed updated UML diagram
 * US 01.02.01 (unpublish experiment)
 * Firebase connectivity with experiments
+* US 02.03.01 (browse questions and replies in an experiment)
 
 Daniel Jeon: <br>
 * US 01.01.01 (publish experiment)
@@ -52,7 +53,7 @@ Gavriel Lowie: <br>
 * Committed project onto GitHub
 * Created Firebase for data storage
 * Created README
-* Edited Work Distribution 
+* Edited Work Distribution and Sprint Planning and Review
 * US 02.01.01 (ask question about an experiment)
 
 Jiho Park: <br>
@@ -63,7 +64,7 @@ Jiho Park: <br>
 Michael Jiang: <br>
 * US 04.01.01 (make profile)
 * US 04.02.01 (edit profile)
-* Added UI mockups in README
+* Added user mockups in README
 * Added references page
 * Updated user mockups
 * Updated storyboard sequence
