@@ -62,6 +62,7 @@ Jiho Park: <br>
 
 Michael Jiang: <br>
 * US 04.01.01 (make profile)
+* US 04.02.01 (edit profile)
 * Added UI mockups in README
 * Added references page
 * Updated user mockups
