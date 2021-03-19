@@ -29,5 +29,5 @@ Francesc, "multiple buttons in fragment, how to redirect to a different layout",
 
 Ruiqin Pi, "Lab 3", 2021-02-03, Public Domain, https://drive.google.com/file/d/1ePP0TvI6-ZWnq6rBCvGgaRn6UPNI-KgS/view?usp=sharing
 
-https://stackoverflow.com/users/1703376/marurban, "RecyclerView onClick", 2015-07-28, Creative Commons Attribution-ShareAlike .0license (CC BY-SA 3.0, https://stackoverflow.com/questions/24471109/recyclerview-onclick
+https://stackoverflow.com/users/1703376/marurban, "RecyclerView onClick", 2015-07-28, Creative Commons Attribution-ShareAlike 3.0license (CC BY-SA 3.0, https://stackoverflow.com/questions/24471109/recyclerview-onclick
     
