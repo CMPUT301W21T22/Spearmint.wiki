@@ -1,10 +1,6 @@
-***
-**User Welcome Screen** <br>
-<img src="https://cdn.discordapp.com/attachments/798265672869871647/814814833936433172/unknown.png" width="250" height="500" /> <br>
-One of the first screens that the user will see, shows the logo of the app. User can enter their username and password to login.
-***
+
 **User Register Account** <br>
-<img src="https://cdn.discordapp.com/attachments/798265672869871647/814815365909053451/unknown.png" width="250" height="500" /> <br>
+<img src="https://user-images.githubusercontent.com/78892182/111787542-ad54ab80-8884-11eb-98b7-73a20b736340.png" width="250" height="500" /> <br>
 This allows the user to register for an account if they do not already have one.
 ***
 **Empty Experiment List** <br>
