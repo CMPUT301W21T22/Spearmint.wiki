@@ -35,27 +35,42 @@ Sandy Yim: <br>
 ## Project Part 3 Deliverables
 Andrew Tran: <br>
 * US 01.01.01 (publish experiment)
+* Completed updated UML diagram
+* US 01.02.01 (unpublish experiment)
+* Firebase connectivity with experiments
 
 Daniel Jeon: <br>
 * US 01.01.01 (publish experiment)
+* US 01.02.01 (unpublish experiment)
+* US 02.01.01 (ask question about an experiment)
+* US 02.02.01 (reply to questions in an experiment)
+* Firebase connectivity with experiments
 
 Gavriel Lowie: <br>
 * US 04.01.01 (make profile)
+* US 04.02.01 (edit profile)
 * Committed project onto GitHub
 * Created Firebase for data storage
 * Created README
 * Edited Work Distribution 
+* US 02.01.01 (ask question about an experiment)
 
 Jiho Park: <br>
 * US 05.01.01 (search experiment with keyword)
+* US 05.02.01 (search results that show experiments with its owner, username, and status)
+* Completed intent testing for all controller classes
 
 Michael Jiang: <br>
 * US 04.01.01 (make profile)
 * Added UI mockups in README
 * Added references page
+* Updated user mockups
+* Updated storyboard sequence
 
 Sandy Yim: <br>
 * US 05.01.01 (search experiment with keyword)
+* US 05.02.01 (search results that show experiments with its owner, username, and status)
 
-*updated as of March 4th, 2021, not complete
+
+*updated as of March 19th, 2021, not complete
 ***
