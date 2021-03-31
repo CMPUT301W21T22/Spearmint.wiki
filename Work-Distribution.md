@@ -74,6 +74,3 @@ Sandy Yim: <br>
 * US 05.01.01 (search experiment with keyword)
 * US 05.02.01 (search results that show experiments with its owner, username, and status)
 
-
-*updated as of March 19th, 2021, not complete
-***
