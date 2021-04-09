@@ -1,6 +1,6 @@
 
 **User Register Account** <br>
-<img src="https://user-images.githubusercontent.com/78892182/111787542-ad54ab80-8884-11eb-98b7-73a20b736340.png" width="250" height="500" /> <br>
+<img src=" " width="250" height="500" /> <br>
 This allows the user to register for an account if they do not already have one.
 ***
 **Empty Experiment List** <br>
