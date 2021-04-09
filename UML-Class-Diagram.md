@@ -9,5 +9,5 @@
 ***
 ## Project Part 4: Object-Oriented Analysis
 ***
-![](https://github.com/CMPUT301W21T22/Spearmint/blob/master/app/Documents/Project%20Part%204.png)
+![](https://github.com/CMPUT301W21T22/Spearmint/blob/master/app/Documents/Project_Part_4_final.png)
 ***
