@@ -35,4 +35,7 @@ https://stackoverflow.com/questions/1957831/center-a-button-in-a-linear-layout
 Google Map Platform, "Quickstart - Adding a Map", Apache 2.0 License, Creative Commons Attribution 4.0 License, https://developers.google.com/maps/documentation/android-sdk/start
 
 Android Coding. (2018, December 27). How to Implement Google Map in Android Studio | GoogleMap | Android Coding [Video]. YouTube. https://www.youtube.com/watch?v=eiexkzCI8m8&t=301s
+
+Hana Fakhouri. (2020, March 21). Increment Decrement App | Android Studio Tutorial. YouTube. https://www.youtube.com/watch?v=kgJugGyff5o
+Android Coding. (2020, November 1). How to Get Current Location in Fragment in Android Studio | CurrentLocation | Android Coding. https://www.youtube.com/watch?v=VdCQoJtNXAg
     
