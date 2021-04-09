@@ -74,3 +74,40 @@ Sandy Yim: <br>
 * US 05.01.01 (search experiment with keyword)
 * US 05.02.01 (search results that show experiments with its owner, username, and status)
 
+***
+
+## Project Part 4
+
+Andrew Tran: <br>
+* (US 06.04.01)
+* (US 06.03.01) 
+* (US 06.01.01)
+* (US 01.05.01)
+* (US 01.02.01)
+* Updated UML diagram
+
+Daniel Jeon: <br>
+* (US 06.01.01)
+* (US 01.05.01)
+* (US 01.04.01)
+* (US 01.02.01)
+
+Jiho Park: <br>
+* (US 01.04.01)
+* Intent testing and unit testing for all testable cases
+
+Gavriel Lowie: <br>
+* (US 03.02.01) 
+* (US 03.01.01)
+* Edited UML diagram
+* Edited work distribution for part 4
+
+Michael Jiang: <br>
+* Updated UML diagram
+* Updated README with user interface mockups
+* Updated storyboard sequence
+
+Sandy Yim: <br>
+* (US 03.03.01)
+* (US 03.01.01)
+* (US 01.04.01)
