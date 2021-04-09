@@ -30,5 +30,9 @@ Ruiqin Pi, "Lab 3", 2021-02-03, Public Domain, https://drive.google.com/file/d/1
 
 https://stackoverflow.com/users/1703376/marurban, "RecyclerView onClick", 2015-07-28, Creative Commons Attribution-ShareAlike 3.0license (CC BY-SA 3.0, https://stackoverflow.com/questions/24471109/recyclerview-onclick
 
-https://stackoverflow.com/questions/1957831/center-a-button-in-a-linear-layout 
+https://stackoverflow.com/questions/1957831/center-a-button-in-a-linear-layout
+
+Google Map Platform, "Quickstart - Adding a Map", Apache 2.0 License, Creative Commons Attribution 4.0 License, https://developers.google.com/maps/documentation/android-sdk/start
+
+Android Coding. (2018, December 27). How to Implement Google Map in Android Studio | GoogleMap | Android Coding [Video]. YouTube. https://www.youtube.com/watch?v=eiexkzCI8m8&t=301s
     
