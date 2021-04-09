@@ -37,5 +37,8 @@ Google Map Platform, "Quickstart - Adding a Map", Apache 2.0 License, Creative C
 Android Coding. (2018, December 27). How to Implement Google Map in Android Studio | GoogleMap | Android Coding [Video]. YouTube. https://www.youtube.com/watch?v=eiexkzCI8m8&t=301s
 
 Hana Fakhouri. (2020, March 21). Increment Decrement App | Android Studio Tutorial. YouTube. https://www.youtube.com/watch?v=kgJugGyff5o
+
 Android Coding. (2020, November 1). How to Get Current Location in Fragment in Android Studio | CurrentLocation | Android Coding. https://www.youtube.com/watch?v=VdCQoJtNXAg
+
+Code Palace, "QR & Barcode Scanner App Tutorial in Android Studio", 2020-8-15, Creative Commons CC, https://www.youtube.com/watch?v=drH63NpSWyk&t=320s
     
