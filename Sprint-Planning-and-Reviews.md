@@ -43,3 +43,15 @@ Project part 4 planning
 Project part 4 planning
 
 ***
+
+# [Thursday, April 1st, 2021](https://github.com/CMPUT301W21T22/Spearmint/wiki/Thursday,-April-1st,-2021)
+
+Project part 4 planning
+
+***
+
+# [Thursday, March 8th, 2021](https://github.com/CMPUT301W21T22/Spearmint/wiki/Thursday,-April-9th,-2021)
+
+Project part 4 planning
+
+***
